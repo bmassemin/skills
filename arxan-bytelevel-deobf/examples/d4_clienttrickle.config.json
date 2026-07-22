@@ -1,0 +1,21 @@
+{
+  "outdir": "C:/dev/bytelevel_out_skillval",
+  "watch_tags": ["record", "msg"],
+  "d810_project": "hodur_deobfuscation.json",
+  "targets": {
+    "ClientTrickle_HandleMessage": {
+      "addr": "0x7FF6E3C49430",
+      "entry_tags": {"rdx": ["msg", 0]},
+      "call_hooks": {
+        "0x7FF6E3C48B50": [
+          {"tag_reg": {"reg": "rax", "tag": ["record", 0]}},
+          {"tag_mem_at_reg": {"reg": "rcx", "tag": ["record", 0]}}
+        ]
+      }
+    },
+    "ClientTrickle_BuildRecord": {
+      "addr": "0x7FF6E3C48B50",
+      "entry_tags": {"rdx": ["msg", 0], "r8": ["msg+0x10", 0]}
+    }
+  }
+}

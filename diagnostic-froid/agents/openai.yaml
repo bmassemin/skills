@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnostic froid"
+  short_description: "Diagnostic guidé avec les pages du manuel Froid.pdf"
+  default_prompt: "Utilise $diagnostic-froid pour identifier les causes de cette panne et citer les pages de Froid.pdf."
